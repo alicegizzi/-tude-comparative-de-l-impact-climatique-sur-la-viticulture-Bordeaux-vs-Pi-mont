@@ -1,0 +1,45 @@
+region,code_zone,nom_zone,type_zone,categorie_produit,nb_communes,surface_ha,centroid_lat,centroid_lon,flag_aberrant
+Bordeaux,8,Barsac,AOC,Vin de triees successives,1,843.89,44.596346,-0.329495,False
+Bordeaux,14,Bordeaux,AOC,Vin tranquille,449,235269.54,44.886873,-0.302116,True
+Bordeaux,585,Bordeaux supérieur,AOC,Vin tranquille,449,235269.36,44.886873,-0.302116,True
+Bordeaux,20,Cadillac,AOC,Vin de triees successives,22,7661.77,44.673949,-0.315109,False
+Bordeaux,22,Canon Fronsac,AOC,Vin tranquille,2,392.41,44.932457,-0.288203,False
+Bordeaux,31,Crémant de Bordeaux,AOC,"Vin mousseux ""Crémant""",449,235268.75,44.886872,-0.302115,True
+Bordeaux,23,Cérons,AOC,Vin de triees successives,3,1818.0,44.617998,-0.368021,False
+Bordeaux,685,Côtes de Bordeaux,AOC,"Vin de triees successives, Vin tranquille, Vin tranquille",88,35957.23,44.963696,-0.386784,True
+Bordeaux,25,Côtes de Bordeaux-Saint-Macaire,AOC,"Vin de triees successives, Vin tranquille",10,4463.11,44.610387,-0.169245,False
+Bordeaux,18,"Côtes de Bourg, Bourg et Bourgeais",AOC,Vin tranquille,15,6989.57,45.068533,-0.553557,False
+Bordeaux,32,Entre-deux-Mers,AOC,Vin tranquille,131,65429.32,44.747753,-0.152567,True
+Bordeaux,33,Fronsac,AOC,Vin tranquille,7,1730.23,44.945027,-0.289207,False
+Bordeaux,37,Graves,AOC,Vin tranquille,38,15697.87,44.650317,-0.445144,False
+Bordeaux,38,Graves de Vayres,AOC,Vin tranquille,2,1364.52,44.885024,-0.32036,False
+Bordeaux,855,Graves supérieures,AOC,Vin tranquille,38,15697.87,44.650317,-0.445144,False
+Bordeaux,39,Haut-Médoc,AOC,Vin tranquille,25,17514.87,45.124813,-0.750226,False
+Bordeaux,44,Lalande-de-Pomerol,AOC,Vin tranquille,2,1386.73,44.950712,-0.192542,False
+Bordeaux,45,Listrac-Médoc,AOC,Vin tranquille,1,1281.66,45.077722,-0.786443,False
+Bordeaux,46,Loupiac,AOC,Vin de triees successives,1,618.94,44.629252,-0.284202,False
+Bordeaux,47,Lussac Saint-Emilion,AOC,Vin tranquille,1,1862.7,44.964786,-0.094026,False
+Bordeaux,52,Margaux,AOC,Vin tranquille,4,1873.89,45.031366,-0.680956,False
+Bordeaux,55,Montagne-Saint-Emilion,AOC,Vin tranquille,1,2375.37,44.931963,-0.12756,False
+Bordeaux,57,Moulis ou Moulis-en-Médoc,AOC,Vin tranquille,4,1077.86,45.063697,-0.765306,False
+Bordeaux,53,Médoc,AOC,Vin tranquille,40,28006.0,45.207386,-0.80804,False
+Bordeaux,59,Pauillac,AOC,Vin tranquille,4,1636.35,45.195663,-0.769056,False
+Bordeaux,61,Pessac-Léognan,AOC,Vin tranquille,10,4487.88,44.73592,-0.577005,False
+Bordeaux,62,Pomerol,AOC,Vin tranquille,4,964.09,44.929635,-0.211054,False
+Bordeaux,64,Premières Côtes de Bordeaux,AOC,Vin tranquille,38,12004.06,44.702527,-0.349104,False
+Bordeaux,65,Puisseguin Saint-Emilion,AOC,Vin tranquille,1,1027.98,44.929061,-0.073447,False
+Bordeaux,67,Saint-Emilion,AOC,Vin tranquille,9,7102.9,44.884912,-0.152553,False
+Bordeaux,68,Saint-Emilion grand cru,AOC,Vin tranquille,9,7102.9,44.884912,-0.152553,False
+Bordeaux,69,Saint-Estèphe,AOC,Vin tranquille,1,1554.97,45.249616,-0.782933,False
+Bordeaux,70,Saint-Georges-Saint-Emilion,AOC,Vin tranquille,1,274.69,44.92431,-0.139451,False
+Bordeaux,71,Saint-Julien,AOC,Vin tranquille,4,1048.98,45.155591,-0.757567,False
+Bordeaux,72,Sainte-Croix-du-Mont,AOC,Vin de triees successives,1,614.5,44.598987,-0.268139,False
+Bordeaux,75,Sauternes,AOC,Vin de triees successives,5,3056.89,44.563476,-0.324059,False
+Piémont,5,Canelli e l'Asti Spumante,coeur,Paysage viticole UNESCO,,1969.85,44.738166,8.249806,False
+Piémont,2,Il Castello di Grinzane Cavour,coeur,Paysage viticole UNESCO,,7.04,44.652395,7.994722,False
+Piémont,6,Il Monferrato degli Infernot,coeur,Paysage viticole UNESCO,,2559.13,45.051055,8.389745,False
+Piémont,1,La Langa del Barolo,coeur,Paysage viticole UNESCO,,3057.56,44.611,7.964761,False
+Piémont,3,Le Colline del Barbaresco,coeur,Paysage viticole UNESCO,,894.1,44.72079,8.087736,False
+Piémont,4,Nizza Monferrato e il Barbera,coeur,Paysage viticole UNESCO,,2297.66,44.796482,8.304884,False
+Piémont,Buffer_zone_A,Buffer zone A,tampon,Paysage viticole UNESCO,,59352.39,44.716616,8.201519,True
+Piémont,Buffer_zone_B,Buffer zone B,tampon,Paysage viticole UNESCO,,16943.6,45.044733,8.365174,True

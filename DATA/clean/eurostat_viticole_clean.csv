@@ -1,0 +1,98 @@
+pays,niveau_geo,code_geo,territoire,annee,surface_viticole_ha,surface_principale_ha,production_raisin_t,statut_observation,flag_aberrant
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2000,,153000.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2001,,155300.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2002,,156300.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2003,,156400.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2004,,156200.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2005,,156300.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2006,,154100.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2007,,152000.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2010,,145210.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2011,,146450.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2012,,144500.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2013,,144320.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2014,,143660.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2015,,143130.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2016,,142860.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2017,,142870.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2018,,143950.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2019,,142840.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2020,,140930.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2021,,139280.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2022,,137500.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2023,,133910.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2024,,123470.0,,,False
+France,NUTS2,FRI1,Bordeaux (Aquitaine - FRI1),2025,,111820.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2000,,59700.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2001,,59600.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2002,,53800.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2003,,54000.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2004,,52900.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2005,,53500.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2006,,53300.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2007,,53300.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2010,,49510.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2011,,53240.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2012,,47080.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2014,,44140.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2015,,43780.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2016,,44050.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2017,,44620.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2018,,43110.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2019,,42740.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2020,,41960.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2021,,42070.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2022,,40850.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2023,,39280.0,,,False
+Italie,NUTS2,ITC1,Piémont (ITC1),2024,,39390.0,,,False
+France,Pays,FR,France,2000,857400.0,900400.0,7746350.0,,False
+France,Pays,FR,France,2001,859470.0,899000.0,7242920.0,,False
+France,Pays,FR,France,2002,859800.0,895000.0,6840920.0,,False
+France,Pays,FR,France,2003,850680.0,885800.0,6107260.0,,False
+France,Pays,FR,France,2004,849710.0,888100.0,7564050.0,,False
+France,Pays,FR,France,2005,851040.0,893600.0,6796430.0,,False
+France,Pays,FR,France,2006,843800.0,885200.0,6774090.0,,False
+France,Pays,FR,France,2007,829160.0,867400.0,6015550.0,,False
+France,Pays,FR,France,2008,812240.0,,5673490.0,,False
+France,Pays,FR,France,2009,790730.0,,6112510.0,,False
+France,Pays,FR,France,2010,778270.0,801600.0,5915520.0,,False
+France,Pays,FR,France,2011,764060.0,795510.0,6644230.0,,False
+France,Pays,FR,France,2012,761050.0,792700.0,5376210.0,,False
+France,Pays,FR,France,2013,760720.0,793170.0,5539980.0,,False
+France,Pays,FR,France,2014,757460.0,788810.0,6202070.0,,False
+France,Pays,FR,France,2015,752440.0,785020.0,6256050.0,,False
+France,Pays,FR,France,2016,751900.0,786510.0,6025350.0,,False
+France,Pays,FR,France,2017,750940.0,788220.0,5012510.0,,False
+France,Pays,FR,France,2018,751180.0,792830.0,6269540.0,,False
+France,Pays,FR,France,2019,755970.0,795010.0,5490750.0,,False
+France,Pays,FR,France,2020,759800.0,798650.0,5857350.0,,False
+France,Pays,FR,France,2021,757830.0,795440.0,5052250.0,,False
+France,Pays,FR,France,2022,758380.0,795850.0,6178260.0,,False
+France,Pays,FR,France,2023,753340.0,788410.0,6244300.0,,False
+France,Pays,FR,France,2024,741360.0,772650.0,4773430.0,,False
+France,Pays,FR,France,2025,,726880.0,,,False
+Italie,Pays,IT,Italie,2000,908000.0,908000.0,8869500.0,,False
+Italie,Pays,IT,Italie,2001,891600.0,891600.0,8653100.0,,False
+Italie,Pays,IT,Italie,2002,871600.0,871600.0,7393900.0,,False
+Italie,Pays,IT,Italie,2003,791300.0,868200.0,7482900.0,,False
+Italie,Pays,IT,Italie,2004,786700.0,839700.0,8692000.0,,False
+Italie,Pays,IT,Italie,2005,792700.0,792800.0,8553100.0,,False
+Italie,Pays,IT,Italie,2006,786100.0,786100.0,8326700.0,,False
+Italie,Pays,IT,Italie,2007,782200.0,782300.0,7392400.0,,False
+Italie,Pays,IT,Italie,2008,788100.0,,7813000.0,,False
+Italie,Pays,IT,Italie,2009,801900.0,,8242600.0,,False
+Italie,Pays,IT,Italie,2010,777480.0,787190.0,7787790.0,,False
+Italie,Pays,IT,Italie,2011,717570.0,818030.0,7115600.0,,False
+Italie,Pays,IT,Italie,2012,697720.0,734430.0,6903760.0,,False
+Italie,Pays,IT,Italie,2013,702110.0,,8010360.0,,False
+Italie,Pays,IT,Italie,2014,682180.0,650660.0,6930790.0,,False
+Italie,Pays,IT,Italie,2015,672860.0,694570.0,7649480.0,,False
+Italie,Pays,IT,Italie,2016,673760.0,692240.0,8248530.0,,False
+Italie,Pays,IT,Italie,2017,670090.0,699420.0,7169750.0,,False
+Italie,Pays,IT,Italie,2018,675820.0,701060.0,8513640.0,,False
+Italie,Pays,IT,Italie,2019,697910.0,697910.0,7900120.0,,False
+Italie,Pays,IT,Italie,2020,703900.0,703900.0,8222360.0,,False
+Italie,Pays,IT,Italie,2021,702670.0,702670.0,8149400.0,,False
+Italie,Pays,IT,Italie,2022,709890.0,709890.0,8437970.0,,False
+Italie,Pays,IT,Italie,2023,713350.0,713350.0,6668830.0,,False
+Italie,Pays,IT,Italie,2024,715790.0,715790.0,7637640.0,,False

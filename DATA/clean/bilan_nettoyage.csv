@@ -1,0 +1,13 @@
+table,lignes_avant,lignes_apres,variation_lignes,colonnes_avant,colonnes_apres,manquants_avant,manquants_apres,doublons_avant,doublons_apres,aberrants_signales,remarque
+meteo_france_clean,1362311,644804,-717507,10,13,2198679,817093,0,0,0,"Période 1990-2025, dates typées, temp_moy_estimee_c ajoutée"
+meteo_zones_clean,131490,131490,0,6,11,0,0,0,0,0,"Noms normalisés, régions et coordonnées lat/lon/altitude ajoutées"
+aoc_bordeaux_clean,1982,36,-1946,19,11,5946,0,109,0,5,"Agrégation en 36 AOC, surfaces exactes en ha, simplification 15 m et EPSG:4326"
+unesco_piemont_clean,8,8,0,3,11,2,8,0,0,2,"Distinction zones coeur/tampon, surfaces exactes en ha, simplification 15 m et EPSG:4326"
+douanes_gironde_clean,1120,10,-1110,22,10,24640,10,1119,0,0,Extraction ligne 33 Gironde sur 10 fichiers (2009-2018)
+istat_piemonte_clean,572,21,-551,19,10,5449,52,0,0,0,"Exclusion TABLEGRAPES, harmonisation ha et hl par année"
+appellations_piemont_federdoc_clean,4,60,56,1,6,0,0,0,0,0,Extraction PDF Federdoc 2024 : 19 DOCG et 41 DOC (sans renvois *)
+eurostat_viticole_clean,192,97,-95,10,10,384,196,0,0,0,"Conversion 1000 ha -> ha et 1000 t -> t, pivot par territoire et année"
+millesimes_hachette_clean,11,30,19,8,10,1,60,0,0,0,"Extraction Bordeaux rouge, liquoreux et blanc sec (/20 -> /100)"
+millesimes_winespectator_clean,55,27,-28,10,10,162,0,0,0,0,"Suppression lignes dupliquées et colonnes Unnamed, extraction notes /100"
+millesimes_barolo_clean,23,23,0,1,10,0,23,0,0,0,Conversion étoiles (✭ et ½) en note numérique /5 puis /100
+TOTAL ENSEMBLE DES SOURCES,1497768,776606,-721162,,,2235263,817442,1228,0,7,Synthèse cumulée des transformations (données brutes intactes)
