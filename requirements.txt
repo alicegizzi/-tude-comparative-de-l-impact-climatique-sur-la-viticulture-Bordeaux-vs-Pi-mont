@@ -1,0 +1,14 @@
+voila
+numpy
+pandas
+requests
+statsmodels
+beautifulsoup4
+scipy
+pyproj
+geopandas
+plotly
+anywidget
+ipywidgets
+ipython
+ipyleaflet
